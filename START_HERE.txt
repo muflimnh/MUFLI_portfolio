@@ -1,0 +1,7 @@
+MUFLI PORTFOLIO — START HERE
+
+1. Extract this ZIP so you have a normal folder called Mufli-Portfolio-Repo.
+2. In Antigravity, choose New Project, then Add Folder, and select that extracted folder.
+3. When you see the project open in Antigravity, tell me “done” and I’ll guide you through the next step.
+
+This folder contains the website source and its Git repository. You do not need to run any commands to open it.

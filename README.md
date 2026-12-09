@@ -4,13 +4,13 @@ A responsive, monochrome one-page portfolio for Mubaris Mufli Muhammath. It curr
 
 ## Preview locally
 
-From this folder, start any static file server and open the address it prints. For example:
+From this folder, run the npm development script and open `http://localhost:4174`:
 
 ```sh
-python3 -m http.server 4173
+npm run dev
 ```
 
-Then visit `http://localhost:4173`.
+The site is plain HTML, CSS, and JavaScript, so this starts a static file server without installing dependencies. You can also run `npm start`.
 
 ## Personalize before publishing
 
