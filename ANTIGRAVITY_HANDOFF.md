@@ -1,41 +1,38 @@
-# Continue this portfolio in Antigravity, Codex, or another AI editor
+# Continue this portfolio
 
-## Open the project
+## Project setup
 
-Open this folder as your project/workspace in Antigravity:
+This is a single-page static site made with HTML, CSS and vanilla JavaScript. It has no framework, router, build step or package dependencies. The page structure is in `index.html`, styles are in `styles.css`, contact values are in `script.js`, and small graphics are in `assets/`.
 
-`/Users/mubarismuflimuhammath/Documents/Codex/2026-12-07/referenced-chatgpt-conversation-this-is-an-2`
-
-In Antigravity, create a project, choose **Add Folder**, select this folder, then start an agent conversation from that project. The official [Antigravity getting started guide](https://antigravity.google/docs/ide-getting-started/) covers the current project and editor setup.
-
-To work with Codex, open this same folder in the Codex app or another supported Codex surface. The source files are local and shared: there is no conversion or import step. Keep only one coding agent editing the folder at a time so changes do not overwrite one another. Antigravity and Codex can each review or implement work in that shared folder; their model and agent integrations depend on the setup installed in your editor. See the official [Codex guide](https://developers.openai.com/learn/codex).
-
-## Run the site
-
-This is a plain HTML/CSS/JavaScript site, so it needs no package installation or build step. Open a terminal in this folder and run:
+Run the local preview from this folder:
 
 ```sh
-python3 -m http.server 4173
+npm run dev
 ```
 
-Open `http://localhost:4173` in a browser. Stop the preview with `Ctrl+C` in the terminal.
+Open `http://localhost:4174`. Stop the server with `Ctrl+C` in the terminal. The server uses Python's standard library; no `npm install` is needed.
 
-## Copy this prompt into an AI coding agent
+## Design and accessibility
 
-```text
-Continue the personal portfolio in this folder. First read README.md and ANTIGRAVITY_HANDOFF.md, then inspect index.html, styles.css, and script.js.
+- Keep the visual system strictly black, white and grayscale.
+- Preserve the responsive single-page layout, semantic landmarks, skip link, visible keyboard focus, mobile menu and reduced-motion support.
+- Keep animation subtle and avoid horizontal overflow at small widths.
+- `assets/profile-photo.svg` is an abstract placeholder, not a portrait. Replace it only after Mufli supplies a photo.
+- `assets/cinevault-preview.svg` is an illustrated project preview, not a screenshot. Replace it with a genuine app screenshot if one becomes available.
 
-Keep the existing strict monochrome visual direction, responsive layout, accessibility, and lightweight static setup. The portfolio currently includes ColomboHomesLK and the multilingual AI inbox SDGP concept. Do not re-add CourseEnrolment.
+## Personal and project facts
 
-Use only facts and URLs I provide. Do not invent contact details, project links, dates, outcomes, skills levels, awards, or credentials. Leave unknown details clearly marked and ask me for them. Replace the abstract profile placeholder only if I provide a portrait.
+- Name: Mubaris Mufli Muhammath.
+- Title: Computer Science Undergraduate | Aspiring Software Engineer.
+- Education: BSc (Hons) Computer Science, Informatics Institute of Technology, Sri Lanka; University of Westminster.
+- Current projects: CineVault, ColomboHomesLK, InView (multilingual inbox concept), and CourseEnrolment.
+- CineVault demo: `https://muflimnh.github.io/CineVault/`.
+- CineVault repository: `https://github.com/muflimnh/CineVault`.
+- CourseEnrolment is an in-progress Java / Spring Boot REST API. Its repository is private; don't present it as a public repository link unless its access changes.
+- Contact details are maintained in `script.js` under `portfolioDetails.contact`.
 
-Before editing, summarize the files you plan to change. After editing, check JavaScript syntax, internal links, and missing local assets, then open the page and review it at desktop and mobile widths. Report what changed and any details you still need from me. Do not publish or deploy the site unless I explicitly ask.
-```
+Use only details supported by the current portfolio, the project documentation or facts Mufli provides. Do not invent dates, outcomes, experience, credentials, public links or proficiency levels. Do not expose information copied from private project documentation that is not needed for the portfolio.
 
-## Update your details
+## Change guidance
 
-- Your current email, phone, LinkedIn, GitHub, location, ColomboHomesLK URL, and InView project URL are in `script.js`; edit those values if they change.
-- Replace `assets/profile-photo.svg` with your portrait and update the matching image `src` in `index.html`.
-- Add any new project only after you provide its name, description, technologies, and URL.
-
-The current preview is local. No public website has been deployed.
+Inspect the existing page before editing. Prefer small changes to the current files and avoid adding dependencies. After changes, check JavaScript syntax and local links/assets, then review desktop and mobile layouts when browser access is available. Do not publish or deploy without an explicit destination and instruction.
