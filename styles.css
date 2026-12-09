@@ -473,7 +473,7 @@ figure, p { margin: 0; }
 .project-card-featured {
   display: grid;
   grid-column: 1 / -1;
-  grid-template-areas: "top top" "visual content" "visual tags" "visual actions";
+  grid-template-areas: "top top" "visual content" "tags tags" "actions actions";
   grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
   align-items: start;
   column-gap: clamp(22px, 4vw, 58px);
