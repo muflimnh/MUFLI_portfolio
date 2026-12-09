@@ -436,10 +436,10 @@ figure, p { margin: 0; }
   border-bottom: 1px solid var(--dark-line);
 }
 
-.skill-group-label { padding-top: 9px; color: #aaa; font-size: 8px; }
+.skill-group-label { margin: 0; padding-top: 9px; color: #aaa; font-size: 8px; font-weight: 400; }
 .skill-list { display: flex; flex-wrap: wrap; gap: 7px; }
-.skill-list .tech-chip { border-color: #414141; background: #111; color: #e5e5e5; }
-.skill-list .tech-chip:hover { transform: translateY(-1px); border-color: #eee; background: var(--white); color: var(--ink); }
+.skill-badge { display: inline-flex; min-height: 28px; align-items: center; padding: 6px 9px; border: 1px solid #414141; background: #111; color: #e5e5e5; font-size: 9px; line-height: 1.2; transition: background .2s ease, color .2s ease, border-color .2s ease, transform .2s ease; }
+.skill-badge:hover { transform: translateY(-1px); border-color: #eee; background: var(--white); color: var(--ink); }
 
 .skills-footer {
   display: grid;
@@ -665,6 +665,7 @@ figure, p { margin: 0; }
   .skill-group { grid-template-columns: 1fr; gap: 12px; padding: 18px 0; }
   .skill-group-label { padding: 0; font-size: 7px; }
   .skill-list { gap: 6px; }
+  .skill-badge { min-height: 26px; padding: 5px 8px; font-size: 8px; }
 
   .skills-footer { grid-template-columns: 1fr 3fr; padding-top: 18px; }
   .skills-footer > span { font-size: 7px; }
