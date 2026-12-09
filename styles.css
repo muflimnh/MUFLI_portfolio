@@ -437,9 +437,9 @@ figure, p { margin: 0; }
 }
 
 .skill-group-label { padding-top: 9px; color: #aaa; font-size: 8px; }
-.skill-list { display: flex; flex-wrap: wrap; gap: 8px; }
-.skill-list span { padding: 9px 12px; border: 1px solid #626262; color: #eee; font-size: 10px; transition: background .2s, color .2s; }
-.skill-list span:hover { background: var(--white); color: var(--ink); }
+.skill-list { display: flex; flex-wrap: wrap; gap: 6px; }
+.skill-list .tech-chip { border-color: #414141; background: #111; color: #e5e5e5; }
+.skill-list .tech-chip:hover { transform: translateY(-1px); border-color: #eee; background: var(--white); color: var(--ink); }
 
 .skills-footer {
   display: grid;
@@ -535,8 +535,8 @@ figure, p { margin: 0; }
 .project-open { color: #555; font-size: 17px; }
 .tag-row { grid-area: tags; display: flex; flex-wrap: wrap; align-items: center; gap: 5px; padding: 0 2px 16px; }
 .stack-heading { padding: 5px 6px; background: var(--ink); color: var(--white); font-family: var(--mono); font-size: 7px; letter-spacing: .08em; }
-.tech-chip { display: inline-flex; min-height: 24px; align-items: center; gap: 4px; padding: 4px 6px; border: 1px solid #c4c4c4; background: #f7f7f7; color: #303030; font-family: var(--mono); font-size: 7px; letter-spacing: .005em; }
-.tech-chip svg { display: block; width: 10px; height: 10px; flex: 0 0 10px; color: #222; }
+.tech-chip { display: inline-flex; width: 72px; height: 50px; flex: 0 0 72px; flex-direction: column; align-items: center; justify-content: center; gap: 3px; padding: 4px; border: 1px solid #c4c4c4; background: #f7f7f7; color: #303030; font-family: var(--mono); font-size: 7px; line-height: 1.1; letter-spacing: .005em; text-align: center; transition: background .2s ease, color .2s ease, border-color .2s ease, transform .2s ease; }
+.tech-chip svg { display: block; width: 12px; height: 12px; flex: 0 0 12px; color: currentColor; }
 .tech-chip-unknown { border-style: dashed; color: #666; }
 .tech-chip-unknown svg { color: #666; }
 .project-actions { grid-area: actions; display: flex; flex-wrap: wrap; gap: 8px; padding: 0 2px 2px; }
@@ -666,7 +666,7 @@ figure, p { margin: 0; }
   .skill-group { grid-template-columns: 1fr; gap: 12px; padding: 18px 0; }
   .skill-group-label { padding: 0; font-size: 7px; }
   .skill-list { gap: 6px; }
-  .skill-list span { padding: 8px 9px; font-size: 8px; }
+
   .skills-footer { grid-template-columns: 1fr 3fr; padding-top: 18px; }
   .skills-footer > span { font-size: 7px; }
   .skills-footer p { font-size: 9px; }
@@ -681,8 +681,8 @@ figure, p { margin: 0; }
   .project-card-main p:not(.project-kicker) { font-size: 10px; }
   .project-kicker { font-size: 6px; }
   .tag-row { gap: 5px; padding-bottom: 13px; }
-  .tech-chip { min-height: 22px; gap: 4px; padding: 3px 5px; font-size: 7px; }
-  .tech-chip svg { width: 9px; height: 9px; flex-basis: 9px; }
+  .tech-chip { width: 68px; height: 48px; flex-basis: 68px; gap: 3px; padding: 3px; font-size: 7px; }
+  .tech-chip svg { width: 11px; height: 11px; flex-basis: 11px; }
   .stack-heading { font-size: 6px; }
   .project-button { min-height: 36px; padding: 0 9px; font-size: 8px; }
   .project-hint { text-align: left; font-size: 6px; }
