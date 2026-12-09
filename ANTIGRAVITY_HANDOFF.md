@@ -25,10 +25,11 @@ Open `http://localhost:4174`. Stop the server with `Ctrl+C` in the terminal. The
 - Name: Mubaris Mufli Muhammath.
 - Title: Computer Science Undergraduate | Aspiring Software Engineer.
 - Education: BSc (Hons) Computer Science, Informatics Institute of Technology, Sri Lanka; University of Westminster.
-- Current projects: CineVault, ColomboHomesLK, InView (multilingual inbox concept), and CourseEnrolment.
+- Current projects: CineVault, ColomboHomesLK and InView (multilingual inbox concept).
 - CineVault demo: `https://muflimnh.github.io/CineVault/`.
 - CineVault repository: `https://github.com/muflimnh/CineVault`.
-- CourseEnrolment is an in-progress Java / Spring Boot REST API. Its repository is private; don't present it as a public repository link unless its access changes.
+- ColomboHomesLK uses Next.js, React, TypeScript, Tailwind CSS, Supabase, Amazon S3, Zod and Lucide React, based on its repository's `package.json`.
+- InView's technology stack is not included in the available project information. Keep the current “details unavailable” note until the stack is confirmed.
 - Contact details are maintained in `script.js` under `portfolioDetails.contact`.
 
 Use only details supported by the current portfolio, the project documentation or facts Mufli provides. Do not invent dates, outcomes, experience, credentials, public links or proficiency levels. Do not expose information copied from private project documentation that is not needed for the portfolio.
