@@ -1,6 +1,6 @@
-# Mufli — Personal Portfolio
+git status# Mufli — Personal Portfolio
 
-A responsive, monochrome one-page portfolio for Mubaris Mufli Muhammath. It uses plain HTML, CSS and JavaScript, with no build step or package dependencies. Featured work includes CineVault, ColomboHomesLK and InView.
+A responsive, monochrome one-page portfolio for Mubaris Mufli Muhammath. It currently features ColomboHomesLK and the multilingual inbox concept. It uses plain HTML, CSS and JavaScript, so there is no build step or dependency install.
 
 ## Preview locally
 
@@ -10,26 +10,21 @@ From this folder, run the npm development script and open `http://localhost:4174
 npm run dev
 ```
 
-The site is plain HTML, CSS and JavaScript, so this starts a static file server without installing dependencies. You can also run `npm start`. Stop the server with `Ctrl+C`.
+The site is plain HTML, CSS, and JavaScript, so this starts a static file server without installing dependencies. You can also run `npm start`.
 
 ## Personalize before publishing
 
-- **Portrait:** `assets/profile-photo.svg` is abstract placeholder artwork, not a likeness. Replace it with a real portrait when one is available and update the `src` in `index.html`.
-- **Contact details:** The current email, LinkedIn, GitHub and location values are in `script.js` under `portfolioDetails.contact`.
-- **Project links:** Public project links are in `index.html`.
-- **Project stacks:** Each project card shows its confirmed technology stack with local monochrome logos. InView’s stack details were not available in the project information, so the card says so instead of guessing.
-- **Project preview:** `assets/cinevault-preview.svg` is an illustrated grayscale interface preview, not a screenshot. CineVault’s live demo and repository buttons point to verified project links.
-- **Copy:** Review the project descriptions and personal details before publishing, and keep experience, qualifications and skill claims accurate.
+- **Portrait:** Replace `assets/profile-photo.svg` with your own image, then update the image `src` in `index.html` to match its filename. The current artwork is an abstract placeholder, not a likeness.
+- **Contact and project links:** Fill in the empty values near the top of `script.js` under `portfolioDetails`.
+- **Location:** Add the location in that same `contact` object when you want it shown.
+- **Copy:** Review the project descriptions and update them to match the final versions you want to present.
 
-No unsupported credentials, dates, outcomes or skill levels have been added.
+The contact and project links currently use details supplied by Mufli. Update them in `script.js` if any of them change. No unsupported credentials, dates, outcomes, or skill levels have been added.
 
 ## Files
 
-- `index.html` — page content, projects and section structure
-- `styles.css` — responsive grayscale design, layout and motion
-- `script.js` — mobile navigation, contact links and accessible section reveals
+- `index.html` — page content and section structure
+- `styles.css` — responsive monochrome design and motion
+- `script.js` — menu, project card interactions, and editable links
 - `assets/profile-photo.svg` — replaceable abstract profile placeholder
-- `assets/cinevault-preview.svg` — illustrated CineVault interface preview
-- `assets/tech-icons.svg` — local monochrome technology logo sprite
 - `assets/favicon.svg` — M. site icon
-- `ANTIGRAVITY_HANDOFF.md` — project guidance for a future coding session
